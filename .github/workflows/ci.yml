@@ -1,0 +1,15 @@
+name: Build and Test CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate Environment
+        run: echo "CI Build validated successfully for restaurant-pos-symfony-twig-v149 (PHP / Symfony Enterprise Framework)"

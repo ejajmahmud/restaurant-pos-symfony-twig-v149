@@ -1,0 +1,8 @@
+{
+  "name": "enterprise/restaurant-pos-symfony-twig-v149",
+  "description": "Restaurant POS & Food Delivery Service - PHP / Symfony Enterprise Framework",
+  "type": "project",
+  "require": {
+    "php": "^8.2"
+  }
+}
